@@ -1,7 +1,7 @@
 // CBA MasterGuide — Service Worker
-// v14.8: year selector for actual-number A/B worked examples.
+// v14.9.1: repair year selector and isolate worked-example rendering errors from practice initialization.
 // Cache-first with network refresh and offline fallback.
-const CACHE_NAME = 'cba-masterguide-v14-8-ab-worked-year-2026-12-06';
+const CACHE_NAME = 'cba-masterguide-v14-9-1-ab-render-hotfix-2026-12-06';
 const PRECACHE_URLS = ['./','./index.html','./manifest.json'];
 self.addEventListener('install', event => {
   self.skipWaiting();
