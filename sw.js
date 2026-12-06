@@ -1,7 +1,7 @@
 // CBA MasterGuide — Service Worker
-// v14.7: collapsible common method + source-first mobile A/B exercise layout.
+// v14.8: year selector for actual-number A/B worked examples.
 // Cache-first with network refresh and offline fallback.
-const CACHE_NAME = 'cba-masterguide-v14-7-ab-mobile-2026-12-06';
+const CACHE_NAME = 'cba-masterguide-v14-8-ab-worked-year-2026-12-06';
 const PRECACHE_URLS = ['./','./index.html','./manifest.json'];
 self.addEventListener('install', event => {
   self.skipWaiting();
