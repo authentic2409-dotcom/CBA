@@ -1,7 +1,7 @@
 // CBA MasterGuide — Service Worker
-// v14.6: cache version bump for cloud-sync reliability fixes.
+// v14.7: collapsible common method + source-first mobile A/B exercise layout.
 // Cache-first with network refresh and offline fallback.
-const CACHE_NAME = 'cba-masterguide-v14-6-cloud-sync-2026-12-06';
+const CACHE_NAME = 'cba-masterguide-v14-7-ab-mobile-2026-12-06';
 const PRECACHE_URLS = ['./','./index.html','./manifest.json'];
 self.addEventListener('install', event => {
   self.skipWaiting();
