@@ -1,7 +1,8 @@
-// CBA MasterGuide — Service Worker
-// v14.9.1: repair year selector and isolate worked-example rendering errors from practice initialization.
-// Cache-first with network refresh and offline fallback.
-const CACHE_NAME = 'cba-masterguide-v14-9-1-ab-render-hotfix-2026-12-06';
+// CBA MasterGuide Service Worker v15.4.0
+// Seven-year past-exam release: 2019-2025 only.
+// The cache namespace is versioned; localStorage, IndexedDB, learning history,
+// pastMaster, and Supabase user records are not cleared or reset.
+const CACHE_NAME = 'cba-masterguide-v15-4-0-seven-years-2026-12-07';
 const PRECACHE_URLS = ['./','./index.html','./manifest.json'];
 self.addEventListener('install', event => {
   self.skipWaiting();
@@ -14,7 +15,7 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   event.respondWith(caches.open(CACHE_NAME).then(cache => cache.match(event.request).then(cached => {
     const network = fetch(event.request).then(response => {
-      if (response && response.status === 200) cache.put(event.request,response.clone());
+      if (response && response.status === 200) cache.put(event.request, response.clone());
       return response;
     }).catch(() => cached);
     return cached || network;
