@@ -1,8 +1,7 @@
-// CBA MasterGuide Service Worker v15.5.5
-// Seven-year past-exam release: 2019-2025 only.
-// The cache namespace is versioned; localStorage, IndexedDB, learning history,
-// pastMaster, and Supabase user records are not cleared or reset.
-const CACHE_NAME = 'cba-masterguide-v15-5-5-seven-years-2026-12-08';
+// CBA MasterGuide Service Worker v15.6.2
+// Strategy Guide enhancement only. Learning history, localStorage, IndexedDB, pastMaster,
+// and Supabase records are not cleared or reset by this release.
+const CACHE_NAME = 'cba-masterguide-v15-6-2-seven-years-progress-2026-12-09';
 const PRECACHE_URLS = ['./','./index.html','./manifest.json'];
 self.addEventListener('install', event => {
   self.skipWaiting();
